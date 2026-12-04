@@ -1,0 +1,5 @@
+# Install with:  pip install -r requirements.txt
+numpy>=1.24        # matrices and vectors: the maths of everything in this course
+opencv-python>=4.8 # reading images, feature detection, calibration (used later)
+matplotlib>=3.7    # drawing plots and figures for the reports
+pytest>=7.0        # running the small checks in tests/

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large or private data: keep images and videos out of Git (see data/README.md)
+data/*
+!data/README.md
+
+# Generated figures can be recreated by running the examples
+results/*
+!results/.gitkeep
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
