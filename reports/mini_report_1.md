@@ -1,6 +1,6 @@
 # Mini-report 1: Computer vision in your research
 
-**Due:** Dec 11, 2026, on Moodle. Also share your research topic in the Moodle news forum (ニュースフォーラム).
+**Due:** Dec 12, 2026, on Moodle (the Lecture 1 and 2 slides say 12/11; Dec 12 confirmed by Noah). Also share your research topic in the Moodle news forum (ニュースフォーラム).
 
 **Rule:** the topic must include at least one *geometric* computer vision problem:
 spatial representation, coordinate transformation, depth estimation, 3D reconstruction,

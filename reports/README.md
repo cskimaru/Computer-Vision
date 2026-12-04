@@ -10,7 +10,7 @@ assignment instructions in the lecture slides. Write the content yourself.
 
 | File | Report | Due | Weight |
 |---|---|---|---|
-| [mini_report_1.md](mini_report_1.md) | Mini-report 1: CV in your research | Fri Dec 11, 2026 | 20% (mini-reports) |
+| [mini_report_1.md](mini_report_1.md) | Mini-report 1: CV in your research | Sat Dec 12, 2026 | 20% (mini-reports) |
 | [report_1.md](report_1.md) | Exercise report 1 | Tue Dec 22, 2026 | 80% (two exercise reports together) |
 | [report_2.md](report_2.md) | Exercise report 2 + 3-minute talk | Tue Feb 2, 2027 | (see above) |
 

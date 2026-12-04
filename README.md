@@ -19,7 +19,7 @@ Grading (Lecture 2 slides): **20%** mini-reports, **80%** two exercise reports. 
 
 | Deliverable | Due | What it asks for |
 |---|---|---|
-| **Mini-report 1** | Fri **Dec 11, 2026** | (1) Topic and background, the research problem. (2) Input data and expected output; own or public data. (3) Approaches suggested by GenAI vs. your own, and their differences. (4) Post your topic in the Moodle news forum. |
+| **Mini-report 1** | Sat **Dec 12, 2026** | (1) Topic and background, the research problem. (2) Input data and expected output; own or public data. (3) Approaches suggested by GenAI vs. your own, and their differences. (4) Post your topic in the Moodle news forum. |
 | **Exercise report 1** | Tue **Dec 22, 2026** | ① A partner of a different nationality (mutual). ② **Your own approach, without any GenAI help**, using Scene Geometry I and II. ③ A GenAI approach: tool, model and version, prompts, suggested approach. ④ Your partner's idea and how it differs from yours and from GenAI's. |
 | **Exercise report 2** | Tue **Feb 2, 2027** | ① Partner (same or new). ② Solve your problem with **only techniques from this course**: results, validation, conclusions, and which approach you picked (own, GenAI or partner's) and why. ③ A **3-minute talk** on Jan 22, 26 or 29 (book with Du in person on Jan 14 or 19, then post the slot and upload slides on Moodle). ⑤ Three strengths and three weaknesses of another student's topic. |
 
@@ -44,8 +44,8 @@ generative AI.
 
 ## Plan
 
-1. **By Dec 11:** choose the research topic and write Mini-report 1. Post the topic on Moodle.
-2. **Dec 11 to 22:** find a partner, write your own approach (no GenAI), collect the GenAI
+1. **By Dec 12:** choose the research topic and write Mini-report 1. Post the topic on Moodle.
+2. **Dec 12 to 22:** find a partner, write your own approach (no GenAI), collect the GenAI
    approach with exact prompts, compare with your partner, submit Report 1.
 3. **Dec 15 to Jan 12:** as the camera, epipolar and stereo lectures happen, add those tools to
    `src/cvgeom/` and try them on your own data in `data/`.
