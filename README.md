@@ -9,7 +9,12 @@ built around **your own research topic**, which must involve at least one geomet
 computer vision problem (spatial representation, coordinate transformation, depth
 estimation, 3D reconstruction, or camera motion estimation).
 
-> **Research topic:** _to be decided_ (write it here once chosen)
+> **Research topic (proposed, Dec 6):** *Split-scene 3D reconstruction across multiple clouds.*
+> The photos of one scene are divided among several cloud providers so that no provider sees
+> the whole scene, yet one complete 3D model at real-world scale is still recovered, with every
+> camera's pose. Geometric problems: camera pose estimation, 3D reconstruction (SfM) and
+> coordinate transformation between partial models. Fallback topic: single-view metrology
+> (Criminisi 1999) offered as a cloud measuring service.
 
 ---
 
@@ -44,12 +49,15 @@ generative AI.
 
 ## Plan
 
-1. **By Dec 11:** choose the research topic and write Mini-report 1. Post the topic on Moodle.
+1. **By Dec 11:** confirm the topic, rewrite the draft in [`reports/mini_report_1.md`](reports/mini_report_1.md)
+   in your own words, write section 3b yourself, submit, and post the topic on the Moodle forum.
 2. **Dec 11 to 22:** find a partner, write your own approach (no GenAI), collect the GenAI
    approach with exact prompts, compare with your partner, submit Report 1.
 3. **Dec 15 to Jan 12:** as the camera, epipolar and stereo lectures happen, add those tools to
    `src/cvgeom/` and try them on your own data in `data/`.
 4. **Jan 14 or 19:** book the presentation slot with Du.
+   Over the winter break, read the 2025 SfM handouts (7 to 10), because SfM is only taught on Jan 14 and 19.
+   Take the photos and calibrate the phone early, so the data is ready.
 5. **Jan 14 to 29:** build the chosen approach in `experiments/`, measure how well it works,
    and prepare the 3-minute slides.
 6. **By Feb 2:** write and submit Report 2, including the review of another student's topic.
