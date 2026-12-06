@@ -14,35 +14,39 @@ or camera motion estimation.
 
 ---
 
-**Working title:** A geometry-aware smart vending machine: estimating where a customer is,
-where they are heading and what they are looking at, to show relevant products
+**Working title:** Geometry-aware smart marketing: measuring customer approach and attention
+with a single camera to target in-store advertising (case study: a vending machine)
 
 ## 1. Research topic and background
 
 _Draft (rewrite in your own words):_
 
-Digital signage on vending machines usually plays the same advertisement to everyone, whether
-or not anyone is nearby or looking. My research is a smart advertising system for a vending
-machine. A camera on the machine watches people approaching, estimates their apparent age
-group and gender, and shows the products they are most likely to buy.
+My research is in **smart marketing**: using sensing to show the right advertisement to the
+right person at the right moment in a physical shop. Online, advertisers know who is looking
+and for how long. In the physical world, digital signage on shelves, kiosks and vending
+machines mostly plays the same advertisement to everyone, whether or not anyone is nearby or
+paying attention, so marketers cannot measure or target real attention.
 
-Recognising age and gender is a recognition task, but the system also has to solve geometric
-problems to work in the real world:
+A camera on the display can close that gap. It can estimate the apparent age group and gender
+of a customer and pick relevant products. But marketing decisions also depend on *where* the
+customer is and *what they are looking at*, and those are geometric questions:
 
-1. **How far away is the person, and are they approaching?** From one fixed, calibrated
-   camera, the person's distance and position on the floor can be estimated, and tracked over
-   time to tell a passer-by from someone walking towards the machine.
-2. **Are they looking at the machine?** The 3D orientation of the head (head pose) tells
-   whether the person is facing the screen, so the advertisement changes only when someone is
-   actually looking.
+1. **Is the customer approaching the display, and how far away are they?** From one fixed,
+   calibrated camera, a person's position on the floor and their walking direction can be
+   measured in metres. This separates real prospects from passers-by.
+2. **Are they looking at the display?** The 3D orientation of the head (head pose) shows
+   whether the customer is facing the screen. This is the physical equivalent of an online
+   "impression", and it decides when to change the advertisement.
 3. **How tall are they?** Real body height can be measured from a single image (single-view
-   metrology), which gives a geometric cue for adult vs child that does not depend on facial
-   appearance alone.
+   metrology), which gives a geometric cue for adult vs child that does not rely on the face alone.
 
-**Research problem:** can a single camera on a vending machine estimate a person's distance,
-approach direction, head orientation and height accurately enough to decide *when* and *to
-whom* to show a targeted advertisement, and does adding this geometric information make the
-age and gender estimates and the product choice more reliable?
+I use a vending machine as the case study because it is a common, self-contained point of sale
+with a screen and a clear purchase decision.
+
+**Research problem:** can a single camera on a display measure a customer's distance, approach
+direction, head orientation and height accurately enough to decide *when* and *to whom* to show
+a targeted advertisement, and does adding this geometric information make targeting and
+attention measurement more reliable than face recognition alone?
 
 _Notes for you: add one or two sentences on why this interests you (for example vending
 machines are everywhere in Japan), and on privacy: images should be processed on the device
