@@ -9,12 +9,10 @@ built around **your own research topic**, which must involve at least one geomet
 computer vision problem (spatial representation, coordinate transformation, depth
 estimation, 3D reconstruction, or camera motion estimation).
 
-> **Research topic (chosen Dec 6):** *Geometry-aware smart marketing*, with a vending machine as the
-> case study. A camera on the display estimates the apparent age group and gender of an approaching person and shows
-> products they are likely to buy. The geometric part, which the course requires: estimating the
-> person's distance, position and walking direction on the floor (camera model + ground-plane
-> homography), head orientation to tell if they are looking (3D rotation + PnP), and height from
-> a single view (single-view metrology).
+> **Research topic (Dec 10):** *Evaluating Homography-Based Document Rectification.* A flat A4 page is photographed from 0° to 70°, rectified with a homography, and the
+> accuracy is measured with manually clicked and automatically detected corners.
+> Code: [`experiments/document_rectification/`](experiments/document_rectification/).
+> Backup topic with working code: single-view metrology ([`experiments/single_view_metrology/`](experiments/single_view_metrology/)).
 
 ---
 
@@ -56,9 +54,8 @@ generative AI.
 3. **Dec 15 to Jan 12:** as the camera, epipolar and stereo lectures happen, add those tools to
    `src/cvgeom/` and try them on your own data in `data/`.
 4. **Jan 14 or 19:** book the presentation slot with Du.
-   Calibrate the camera after the Dec 15 and 18 lectures, and record test videos with floor
-   markers over the winter break, so the data is ready. Read the 2025 PnP handout (8) early,
-   because head pose uses it.
+   Calibrate the phone camera after the Dec 15 and 18 lectures (`calibrate.py`), print the A4
+   test sheet and take the angle photos over the winter break, so the data is ready.
 5. **Jan 14 to 29:** build the chosen approach in `experiments/`, measure how well it works,
    and prepare the 3-minute slides.
 6. **By Feb 2:** write and submit Report 2, including the review of another student's topic.
