@@ -7,6 +7,13 @@ Each file matches a lecture:
     projection.py    -> Scene Geometry II (orthography, scaled orthography, para-perspective, perspective)
     vanishing.py     -> Scene Geometry II (vanishing points and the vanishing line)
 
+Research project (single-view metrology):
+    metrology.py     -> heights from the horizon, the vertical VP and one reference height
+    vp_detect.py     -> automatic line segments and vanishing points (LSD + RANSAC)
+    synthetic.py     -> a rendered test scene with an exactly known answer
+    overlay.py       -> the annotated diagnostic image
+    svm.py           -> the full pipeline for one annotated photo
+
 Import it from a script in this repo like this:
     import sys; sys.path.insert(0, "src")
     from cvgeom import homogeneous as hg

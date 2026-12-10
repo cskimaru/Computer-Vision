@@ -9,12 +9,11 @@ built around **your own research topic**, which must involve at least one geomet
 computer vision problem (spatial representation, coordinate transformation, depth
 estimation, 3D reconstruction, or camera motion estimation).
 
-> **Research topic (chosen Dec 6):** *Geometry-aware smart marketing*, with a vending machine as the
-> case study. A camera on the display estimates the apparent age group and gender of an approaching person and shows
-> products they are likely to buy. The geometric part, which the course requires: estimating the
-> person's distance, position and walking direction on the floor (camera model + ground-plane
-> homography), head orientation to tell if they are looking (3D rotation + PnP), and height from
-> a single view (single-view metrology).
+> **Research topic (Dec 10):** *Single-view metrology*: measuring the real height of objects
+> from one uncalibrated photo, using the ground's vanishing line, the vertical vanishing point and one
+> reference height. Automatic line and vanishing-point detection, with a full error analysis.
+> Code: [`experiments/single_view_metrology/`](experiments/single_view_metrology/).
+> The mini-report also presents an alternative, split-scene 3D reconstruction across several clouds.
 
 ---
 
