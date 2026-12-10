@@ -9,11 +9,11 @@ built around **your own research topic**, which must involve at least one geomet
 computer vision problem (spatial representation, coordinate transformation, depth
 estimation, 3D reconstruction, or camera motion estimation).
 
-> **Research topic (Dec 10):** *Single-view metrology*: measuring the real height of objects
-> from one uncalibrated photo, using the ground's vanishing line, the vertical vanishing point and one
-> reference height. Automatic line and vanishing-point detection, with a full error analysis.
-> Code: [`experiments/single_view_metrology/`](experiments/single_view_metrology/).
-> The mini-report also presents an alternative, split-scene 3D reconstruction across several clouds.
+> **Research topic (Dec 10):** *How camera viewing angle affects homography-based document
+> rectification.* A flat A4 page is photographed from 0° to 70°, rectified with a homography, and the
+> accuracy is measured with manually clicked and automatically detected corners.
+> Code: [`experiments/document_rectification/`](experiments/document_rectification/).
+> Backup topic with working code: single-view metrology ([`experiments/single_view_metrology/`](experiments/single_view_metrology/)).
 
 ---
 
@@ -55,9 +55,8 @@ generative AI.
 3. **Dec 15 to Jan 12:** as the camera, epipolar and stereo lectures happen, add those tools to
    `src/cvgeom/` and try them on your own data in `data/`.
 4. **Jan 14 or 19:** book the presentation slot with Du.
-   Calibrate the camera after the Dec 15 and 18 lectures, and record test videos with floor
-   markers over the winter break, so the data is ready. Read the 2025 PnP handout (8) early,
-   because head pose uses it.
+   Calibrate the phone camera after the Dec 15 and 18 lectures (`calibrate.py`), print the A4
+   test sheet and take the angle photos over the winter break, so the data is ready.
 5. **Jan 14 to 29:** build the chosen approach in `experiments/`, measure how well it works,
    and prepare the 3-minute slides.
 6. **By Feb 2:** write and submit Report 2, including the review of another student's topic.

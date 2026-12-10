@@ -2,7 +2,5 @@
 
 | Folder | Project | Status |
 |---|---|---|
-| [`single_view_metrology/`](single_view_metrology/) | Object heights from one photo (vanishing geometry + one reference height) | Pipeline, tests, synthetic evaluation and sensitivity study done. Next: own photos, York Urban, depth baseline. |
-
-Proposal A from the mini-report (split-scene 3D reconstruction across several clouds) needs
-Structure from Motion, which is taught on Jan 14 and 19; it has no code yet.
+| [`document_rectification/`](document_rectification/) | **Main topic (Dec 10):** how camera viewing angle affects homography-based document rectification | Homography, corner detection, synthetic angle sweep, test sheet, real-photo evaluation and tests done. Next: print the sheet, calibrate the phone, take the photos. |
+| [`single_view_metrology/`](single_view_metrology/) | Backup topic: object heights from one photo | Pipeline, tests and synthetic evaluation done. |
