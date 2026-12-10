@@ -9,8 +9,7 @@ built around **your own research topic**, which must involve at least one geomet
 computer vision problem (spatial representation, coordinate transformation, depth
 estimation, 3D reconstruction, or camera motion estimation).
 
-> **Research topic (Dec 10):** *How camera viewing angle affects homography-based document
-> rectification.* A flat A4 page is photographed from 0° to 70°, rectified with a homography, and the
+> **Research topic (Dec 10):** *Evaluating Homography-Based Document Rectification.* A flat A4 page is photographed from 0° to 70°, rectified with a homography, and the
 > accuracy is measured with manually clicked and automatically detected corners.
 > Code: [`experiments/document_rectification/`](experiments/document_rectification/).
 > Backup topic with working code: single-view metrology ([`experiments/single_view_metrology/`](experiments/single_view_metrology/)).

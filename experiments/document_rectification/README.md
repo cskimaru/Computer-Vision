@@ -1,4 +1,4 @@
-# How camera viewing angle affects homography-based document rectification
+# Evaluating Homography-Based Document Rectification
 
 Research question: how does the viewing angle affect the accuracy of rectifying a flat A4 page
 with a homography, and how well do automatically detected corners compare with clicked ones?

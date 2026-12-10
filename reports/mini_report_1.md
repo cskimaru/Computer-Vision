@@ -13,7 +13,7 @@
 
 ---
 
-**Working title:** How Camera Viewing Angle Affects Homography-Based Document Rectification
+**Working title:** Evaluating Homography-Based Document Rectification
 
 ## 1. Research topic, background and problem
 
@@ -113,7 +113,7 @@ obtained, and what it can and cannot measure._
 
 ## 4. Topic posted on the Moodle forum
 
-- [ ] Posted: "How camera viewing angle affects homography-based document rectification. I
+- [ ] Posted: "Evaluating Homography-Based Document Rectification. I
   photograph a printed page from 0° to 60° and measure how accurately a homography recovers its true
   rectangular shape, using manually clicked and automatically detected corners."
 
