@@ -1,29 +1,16 @@
-# experiments/
+# Document rectification experiments
 
-Code for the research topic (Report 2): **a geometry-aware smart vending machine.**
+Project: **Evaluating Homography-Based Document Rectification**.
 
-Nothing here yet on purpose. The method comes from your Report 1 approach (written without
-GenAI), so the pipeline is built after Dec 22. What can be prepared now does not depend on
-the method:
+The intended pipeline is: load a photograph; obtain four page corners manually or automatically; estimate a 3×3 homography; warp the page to a rectangular output; save the output and measurements.
 
-1. **Pick the recording spot.** A real vending machine on campus, or a mock-up (a laptop screen
-   on a table). Fix the camera at a known height.
-2. **Mark the floor** with tape at known distances (for example 1, 2, 3 and 4 m from the machine).
-   These give ground truth for distance.
-3. **Calibrate the camera** after the camera-model lecture (Dec 15 and 18): print a checkerboard,
-   take about 15 photos of it, and store them in `data/calibration/`.
-4. **Record short clips** of volunteers (with their consent) walking past and walking towards the
-   machine. Write down each person's real height. Store clips in `data/recordings/`.
-5. **Download public data** for the recognition part (UTKFace for age and gender, BIWI for head pose).
+## Manual selection
+The program displays the photograph. Click the corners in this order: top-left, top-right, bottom-right, bottom-left. Press Enter to accept, R to reset, and Esc to cancel.
 
-Planned layout once the approach is chosen:
+## Automatic baseline
+Use grayscale conversion, blur, Canny edges, contour extraction and polygon approximation to identify a four-corner page contour. This baseline can fail under shadows, clutter, low contrast, blur, cropping or page curvature. It is not a trained detector.
 
-```
-experiments/
-  calibrate.py         # camera intrinsics from the checkerboard photos
-  locate_person.py     # where the person is on the floor, distance, direction
-  head_pose.py         # is the person facing the screen?
-  age_gender.py        # recognition part (pretrained model)
-  choose_ad.py         # rules from (age group, gender, approaching, looking) to products
-  evaluate.py          # distance error (cm), head-pose error (degrees), accuracy per group
-```
+## Evaluation
+Compare the methods on the same photographs. Use independent internal reference marks or known printed distances to measure geometric error. Report corner localization error, independent reprojection/layout error, success rate and failure cases. Do not report only the fitting error on the same four points used to estimate H.
+
+Record capture conditions. A homography assumes a planar document; it cannot flatten a curled page. Camera viewing angle must be recorded with a repeatable physical setup or measured tilt fixture; it cannot simply be inferred as an exact angle from the photograph without additional assumptions.
