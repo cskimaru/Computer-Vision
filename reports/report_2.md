@@ -1,35 +1,52 @@
-# Exercise report 2
+# Exercise Report 2 — Experimental solution and validation
 
-**Due:** Feb 2, 2027, on Moodle.
+**Project:** Evaluating Homography-Based Document Rectification
 
-## ① Partner
+## 1. Partner
 - Partner name:
 - Partner nationality:
-- My nationality:
+- Same partner as Report 1?:
 
-_You may keep your Report 1 partner or choose a new one (different nationality, mutual)._
+## 2. Solve the research problem using course techniques
+- Selected approach (own / GenAI-suggested / partner's):
+- Reason for selection:
+- Geometric model and assumptions:
+- Dataset and capture conditions:
+- Manual corner selection procedure:
+- Automatic corner detection procedure:
+- Homography estimation:
+- Rectified output dimensions:
 
-## ② Solving the research problem
-Use **only** knowledge and techniques covered in this course.
+### Results
+Insert measured tables and representative input/output images. Include failed trials.
+- Number of photographs:
+- Viewing-condition groups:
+- Manual method success rate:
+- Automatic method success rate:
+- Corner localization error:
+- Independent reference-point/layout error:
+- Failure cases:
 
-- Selected approach: _own / GenAI-suggested / partner's_ (say which)
-- Why I selected it:
-- Method:
-- Results:
-- How I validated it (e.g. reprojection error, known distances, ground truth):
-- Conclusions:
+### Validation and discussion
+- How were reference coordinates obtained?
+- Are evaluation points independent of the four points used to fit H?
+- Comparison of manual and automatic methods:
+- Effect of viewing angle:
+- Limitations (planarity, shadows, occlusion, blur, page curl):
+- Conclusion:
 
-_The code for this lives in `src/` and `experiments/` in this repository._
-
-## ③ Three-minute presentation
-- Book a slot with Du in person before or after class on **Jan 14 or Jan 19**.
-- Slot options: **Jan 22, Jan 26 or Jan 29**.
-- My slot:
-- [ ] Date and time posted on Moodle
+## 3. Three-minute presentation
+- Presentation slot:
+- [ ] Slot booked with lecturer
 - [ ] Slides uploaded to Moodle
 
-## ⑤ Review of another student's topic
-_Pick a topic from a student other than yourself or your partner._
-- Topic and student:
+## 4. Review of another student's topic
+- Student/topic:
 - Three strengths:
+  1.
+  2.
+  3.
 - Three weaknesses:
+  1.
+  2.
+  3.
