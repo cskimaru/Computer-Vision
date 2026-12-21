@@ -11,6 +11,7 @@ Research project (document rectification):
     homography.py    -> our own DLT, warp, and the plane pose / viewing angle from H and K
     document.py      -> page corner detection, sub-pixel refinement, aspect ratio, rectification
     doc_synthetic.py -> the A4 test sheet with ArUco markers and synthetic photos of it
+    marker_eval.py   -> marker reprojection error (mm): H from 4 corners, markers mapped back with H^-1
 
 Backup project (single-view metrology):
     metrology.py     -> heights from the horizon, the vertical VP and one reference height
